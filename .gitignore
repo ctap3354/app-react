@@ -15,6 +15,9 @@ dist-ssr
 .env.*
 !.env.example
 
+# Published app media stays out of git history
+future-files-player/__cursor/assets/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
